@@ -1,4 +1,4 @@
-# StrangeBug
+# StrayBug
 
 Three interactive experiences: feeding insects, insect Minesweeper, and a musical insect sequencer. Each arrival chooses one. Reloading always chooses a different experience. There is no visible branding, explanation, menu, or reference to the other experiences.
 
@@ -31,4 +31,4 @@ Upload `dist/` to any static host. There are no external scripts, generated imag
 
 The live interface is composited through a WebGL shader. It has explicit scanline beam modulation, RGB aperture-grille triads, bloom, color separation, and edge-preserving internal curvature. The viewport stays rectangular with square corners. Native controls retain focus, keyboard interaction and accessible labels; pointer positions are mapped through the same curvature as the shader. If WebGL is unavailable, the native interface remains usable.
 
-The CRT pass adapts [Matt Sephton’s Serenity Shader](https://github.com/gingerbeardman/webgl-crt-shader). The original shader and its MIT license are retained in `src/vendor/`. All artwork and sound for StrangeBug itself is generated in code.
+The CRT pass adapts [Matt Sephton’s Serenity Shader](https://github.com/gingerbeardman/webgl-crt-shader). The original shader and its MIT license are retained in `src/vendor/`. All artwork and sound for StrayBug itself is generated in code.
