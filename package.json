@@ -1,0 +1,10 @@
+{
+  "name": "strangebug",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check src/app.js && node --check src/feeding.js && node --check src/mines.js && node --check src/music.js && node --check src/audio.js && node --check src/crt.js"
+  }
+}
